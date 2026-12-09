@@ -83,5 +83,6 @@ public class Popolated_II {
         root.right = new Node(3, null, new Node(7), null);
 
         connect(root);
+        printNextPointers(root);
     }
 }
