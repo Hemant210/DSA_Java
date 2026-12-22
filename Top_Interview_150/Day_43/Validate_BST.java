@@ -36,9 +36,7 @@ public class Validate_BST {
         TreeNode root = new TreeNode(2);
         root.left = new TreeNode(1);
         root.right = new TreeNode(3);
-        //root.left.right = new TreeNode(2);
-
-
+        
         System.out.println(isvaliddate(root));
     }
 }
